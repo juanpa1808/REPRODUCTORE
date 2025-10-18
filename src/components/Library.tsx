@@ -21,7 +21,7 @@ export default function (props: Props) {
             </div>
             <div className="flex grid-cols-2 items-center border rounded-md p-10 bg-neutral-950 hover:scale-105 duration-400 cursor-pointer" onClick={handlerClick}>
 
-                <img className="w-25 rounded-full" src={props.cancion.image.url} alt="" />
+                <img className="w-26 rounded-full" src={props.cancion.image.url} alt="" />
                 <div className="text-yellow-50">
                     <h1 className="text-3xl px-8" >
                         {props.cancion.title}
