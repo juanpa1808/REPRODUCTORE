@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css'  
-import Menu from '../components/Menu'
-
+import SongBar from '../components/SongBar'
 ---
 
 
@@ -16,6 +15,7 @@ import Menu from '../components/Menu'
 	</head>
 	<body>
 		<slot />
+		<SongBar client:visible/>
 	</body>
 </html>
 
